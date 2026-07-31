@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>超级玛丽 - HTML5</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-container">
+    <div id="hud">
+      <span class="hud-item">分数: <span id="score">0</span></span>
+      <span class="hud-item">金币: <span id="coins">0</span></span>
+      <span class="hud-item">生命: <span id="lives">3</span></span>
+      <span class="hud-item">时间: <span id="time">300</span></span>
+    </div>
+    <canvas id="gameCanvas" width="800" height="450"></canvas>
+    <div id="overlay" class="hidden">
+      <h1 id="overlay-title">游戏结束</h1>
+      <p id="overlay-message"></p>
+      <button id="restart-btn">重新开始</button>
+    </div>
+    <div id="controls">
+      <p>← → 移动 &nbsp;|&nbsp; 空格 跳跃 &nbsp;|&nbsp; P 暂停</p>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
